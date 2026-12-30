@@ -1,0 +1,18 @@
+:root{
+    --color-noche: #0B0F1A;
+    --color-superficie: #141A29;
+    --color-azul: #4F6EF0;
+    --color-azul-claro: #8FA6FF;
+    --color-azul-tinta: #2FAFD6;
+    --color-niebla: #F4F6FB;
+
+    --color-gris-texto: #5A6178;
+    --color-blanco-texto: #F7F8FC;
+
+    --disponible: #3DDC97;
+    --font-size-h1: clamp(168px, 5vw, 58px);
+    --font-size-h2: clamp(72px, 5vw, 40px);
+    --font-size-h3: clamp(38px, 5vw, 25px);
+    --font-size-texto: clamp(17px, 5vw, 15px);
+
+}

@@ -1,11 +1,57 @@
 <!DOCTYPE html>
 <html lang="es-pe">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/var.css">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/mycomponents.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/site.css">
     <title>Document</title>
 </head>
-<body>
-    <h1>Mi primer portafolio web XD</h1>
+
+<body class="body">
+    <div class="p-r container-header">
+        <header class="header container-xxl">
+            <a class="logo" href="#inicio">
+                <img src="/assets/images/logo.png" alt="Logo">
+                Hugo Sanchez V.
+            </a>
+            <nav class="navegation" id="list-navegation">
+                <ul class="list">
+                    <li class="list-item list-item-title"> MENÚ DE NAVEGACIÓN</li>
+                    <li class="list-item"><a class="link link-active" href="#inicio">Inicio</a></li>
+                    <li class="list-item"><a class="link" href="#proyectos">Proyectos</a></li>
+                    <li class="list-item"><a class="link" href="#retos">Retos</a></li>
+                    <li class="list-item"><a class="link" href="#sobremi">Sobre mí</a></li>
+                    <li class="list-item list-item-mobile">
+                        <a class="btn btn-contact" href="tel:+51944346514" target="_blank">Llamar</a>
+                    </li>
+                </ul>
+
+            </nav>
+            <div class="group-buttons">
+                <a class="btn btn-contact" href="tel:+51944346514" target="_blank">Llamar</a>
+                <button id="main-button" class="icon-button">
+                    <img src="./assets/images/icon-hamburger.png" alt="Menu de navegación">
+                </button>
+            </div>
+        </header>
+    </div>
+    <section id="inicio" class="inicio">
+        <div class="container-xxl">
+
+        </div>
+    </section>
+    <script src="./assets/js/main.js" type="module"></script>
 </body>
+
 </html>
