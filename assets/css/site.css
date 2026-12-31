@@ -36,7 +36,6 @@
     border: 1px solid var(--color-gris-border);
     color: var(--color-niebla);
     font-weight: 500;
-    font-family: clamp(13px, 5vw, 15px);
     position: relative;
     z-index: 1;
 }
@@ -217,7 +216,7 @@
     }
 }
 .disponibilidad-estado{
-    font-size: clamp(13px, 3vw, 30px);
+    font-size: clamp(13px, 3vw, 15px);
 
 }
 @media screen and (max-width: 620px) {
