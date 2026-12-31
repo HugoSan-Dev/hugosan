@@ -2,10 +2,13 @@
     margin: 0 auto;
     max-width: calc(1680px + 72px);
     width: 100%;
+    padding: clamp(14px, 3vw, 28px) clamp(1rem, 5vw, 72px);
+
 }
 
 .container-header {
     width: 100%;
+    
 }
 
 .p-r {
@@ -16,7 +19,13 @@
     color: inherit;
 
 }
-
+.p-y{
+    padding-top: 0 ;
+    padding-bottom: 0;
+}
+.border-top{
+    box-shadow: 0px -2px 0px -1px var(--color-gris-border);
+}
 .icon-button {
     width: 44px;
     height: 44px;
@@ -53,4 +62,24 @@
 .btn:hover {
     transform: translateY(-2px);
     box-shadow: 0px 15px 1.5rem -1rem var(--color-niebla);
+}
+.html{
+    background-color: #E44D26;
+}
+.css{
+    background-color: #2965F1;
+}
+.javascript{
+    background-color: #F7DF1E;
+}
+.git{
+    background-color: #F05032;
+}
+.figma{
+    background-color: #A259FF;
+}
+@media screen and (max-width: 1440px) {
+    .foto{
+        width: 700px;
+    }
 }

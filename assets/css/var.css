@@ -5,9 +5,12 @@
     --color-azul-claro: #8FA6FF;
     --color-azul-tinta: #2FAFD6;
     --color-niebla: #F4F6FB;
+    --color-niebla-2: #C9D0E4;
 
     --color-gris-texto: #5A6178;
     --color-blanco-texto: #F7F8FC;
+    
+    --color-gris-border : #2A3350;
 
     --disponible: #3DDC97;
     --font-size-h1: clamp(168px, 5vw, 58px);

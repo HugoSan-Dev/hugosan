@@ -1,0 +1,286 @@
+.inicio-cartel {
+    position: relative;
+    height: 90dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 32px;
+    color: var(--color-niebla-2);
+    overflow: hidden;
+}
+
+.foto {
+    -webkit-mask-image: linear-gradient(to left, #000 55%, transparent 100%), linear-gradient(to top, transparent 0%, #000 30%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to left, #000 55%, transparent 100%), linear-gradient(to top, transparent 0%, #000 30%);
+    mask-composite: intersect;
+    position: absolute;
+    right: 0px;
+    top: 0;
+    height: 90dvh;
+    width: 810px;
+    object-fit: cover;
+    object-position: 50% 0%;
+    z-index: 0;
+}
+
+.disponibilidad {
+    width: fit-content;
+    padding: 0px 18px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 50px;
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-gris-border);
+    color: var(--color-niebla);
+    font-weight: 500;
+    font-family: clamp(13px, 5vw, 15px);
+    position: relative;
+    z-index: 1;
+}
+
+.disponibilidad>span {
+    width: 19px;
+    min-width: 19px;
+    min-height: 19px;
+    height: 19px;
+    background-color: #1e6e4b;
+    border-radius: 50px;
+    position: relative;
+}
+
+.disponibilidad>span::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: var(--disponible);
+    border-radius: 50px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.saludo {
+    position: relative;
+    z-index: 1;
+    font: 500 clamp(18px, 3vw, 30px) 'Poppins', system-ui, sans-serif;
+}
+
+.carrera {
+    font: 700 clamp(64px, 9vw, 128px)/0.95 'Poppins', system-ui, sans-serif;
+    color: var(--color-niebla);
+    position: relative;
+    z-index: 1;
+
+}
+
+.carrera>span {
+    background: linear-gradient(90deg, #4F6EF0 0%, #8FA6FF 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.description {
+    max-width: 520px;
+    line-height: 1.65;
+    font-size: clamp(16px, 3vw, 20px);
+    position: relative;
+    z-index: 1;
+
+}
+
+.redes {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.btn-redes {
+    position: relative;
+    z-index: 1;
+    background: var(--color-noche);
+    border-radius: 12px;
+    height: 54px;
+    font: 600 clamp(15px, 5vw, 1rem) 'Poppins', system-ui, sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--color-niebla);
+}
+
+.btn-redes:nth-child(1) {
+    background: var(--color-azul);
+}
+
+.btn-redes:nth-child(1):hover {
+    box-shadow: 0px 15px 1.5rem -1rem var(--color-azul);
+}
+
+.btn-redes:nth-child(2),
+.btn-redes:nth-child(3),
+.btn-redes:nth-child(4) {
+    box-shadow: inset 0 0 0 1.5px #3A4466;
+}
+
+.btn-redes:nth-child(3),
+.btn-redes:nth-child(4) {
+    padding: 0px 17px;
+}
+
+.habilidades {
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.anuncio-habilidades {
+    height: 10dvh;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    color: var(--color-niebla-2);
+
+}
+
+.habilidad {
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    background-color: var(--color-superficie);
+    padding: 0px 14px;
+    height: 38px;
+    border-radius: 10px;
+    font-size: clamp(13px, 5vw, 14px);
+}
+
+.habilidad-color {
+    width: 15px;
+    height: 15px;
+    border-radius: 3px;
+}
+
+@media screen and (max-width: 1440px) {
+    .foto {
+        width: 760px;
+    }
+}
+
+@media screen and (max-width: 910px) {
+    .foto {
+        -webkit-mask-image: linear-gradient(to left, #000 45%, transparent 95%), linear-gradient(to top, transparent 0%, #000 35%);
+        -webkit-mask-composite: source-in;
+        mask-image: linear-gradient(to left, #000 45%, transparent 95%), linear-gradient(to top, transparent 0%, #000 35%);
+        mask-composite: intersect;
+        position: absolute;
+        right: -40px;
+        top: 0;
+        height: 640px;
+        width: 560px;
+        object-fit: cover;
+        object-position: 50% 15%;
+        z-index: 0;
+    }
+
+    .inicio {
+        height: fit-content;
+        background: radial-gradient(70% 60% at 80% 30%, rgba(79, 110, 240, 0.28) 0%, rgba(11, 15, 26, 0) 70%), #0B0F1A;
+    }
+
+    .inicio-cartel {
+        height: fit-content;
+        padding-top: 160px;
+        padding-bottom: 72px;
+    }
+
+    .carrera {
+        margin-bottom: 114px;
+    }
+
+    .anuncio-habilidades {
+        height: fit-content;
+        padding: 20px 0px;
+    }
+}
+.disponibilidad-estado{
+    font-size: clamp(13px, 3vw, 30px);
+
+}
+@media screen and (max-width: 620px) {
+    .redes{
+        display: grid;
+        grid-template-columns: repeat(6,1fr);
+    }
+    .btn-redes:nth-child(1){
+        grid-column: 1/7;
+        justify-content: center;
+    }
+    .btn-redes:nth-child(2){
+        grid-column: 1/5;
+        justify-content: center;
+    }
+}
+@media screen and (max-width: 500px) {
+    .foto {
+        display: block;
+        width: 100%;
+        height: 600px;
+        object-fit: cover;
+        object-position: 50% 12%;
+    }
+    .disponibilidad{
+        padding: 0px 13px;
+        height: 34px;
+    }
+    .inicio-cartel{
+        gap: 20px;
+    }
+}
+@media screen and (max-width: 425px) {
+    .foto {
+        -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 45%);
+        mask-image: linear-gradient(to top, transparent 0%, #000 45%);
+        display: block;
+        width: 100%;
+        height: 425px;
+        object-fit: cover;
+        object-position: 50% 12%;
+        right: 0;
+    }
+    .inicio-cartel{
+        padding-top: 350px;
+        padding-bottom: 1rem;
+    }
+    .carrera{
+        margin: 0;
+    }
+}
+@media screen and (max-width: 375px) {
+    .btn-redes:nth-child(1){
+        grid-column: 1/7;
+    }
+    .btn-redes:nth-child(2){
+        grid-column: 1/7;
+    }
+    .btn-redes:nth-child(3),
+    .btn-redes:nth-child(4){
+        justify-content: center;
+    }
+    .btn-redes:nth-child(3){
+        grid-column: 1/4;
+    }
+    .btn-redes:nth-child(4){
+        grid-column: 4/7;
+    }
+}
