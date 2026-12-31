@@ -212,6 +212,9 @@
         height: fit-content;
         padding: 20px 0px;
     }
+    .inicio{
+        background: radial-gradient(70% 60% at 80% 30%, rgba(79,110,240,0.28) 0%, rgba(11,15,26,0) 70%), #0B0F1A;
+    }
 }
 .disponibilidad-estado{
     font-size: clamp(13px, 3vw, 30px);
@@ -264,6 +267,11 @@
     }
     .carrera{
         margin: 0;
+    }
+    .inicio{
+        position: relative;
+overflow: hidden;
+background: radial-gradient(90% 40% at 60% 18%, rgba(79,110,240,0.3) 0%, rgba(11,15,26,0) 70%), #0B0F1A;
     }
 }
 @media screen and (max-width: 375px) {
